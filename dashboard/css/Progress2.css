@@ -1,0 +1,301 @@
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: Progress2 Component CSS 스타일(Component)
+ *                       - 반응형 스타일 적용 
+                            * 1920 x 1080
+                            * 3840 x 2160
+                            * 5120 x 2880                                                                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+/*//=======================================================================================
+// 1920 x 1080 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+.progress2-wrapper {
+  width: 48%;
+  height: 33.9%;
+  min-width: 348px;
+  min-height: 248px;
+  margin-bottom: 1%;
+  background: #141A27;
+  border-radius: 8px;
+  border: 2px solid #142433ff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: relative;
+
+}
+
+
+.progress2-title {
+  color: #B4B8BD;
+  font-size: 45px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin: 0;
+  margin-left: 0.7em;
+  margin-top: 0.4em;
+}
+
+
+.progress2-amount {
+  position: absolute;
+  right: 6%;           /* 오른쪽 기준 좌표 고정 */
+  top: 26%;               /* 필요시 위치 조정 */
+  color: #FFFFFF;
+  font-size: 70px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+
+  transform-origin: right;  /* 변형 기준점 오른쪽 끝 */
+  display: inline-block;   /* inline 대신 block 특성 부여 */
+  white-space: nowrap;     /* 줄바꿈 방지 */
+}
+
+
+.progress2-amount-unit {
+  color: #B4B8BD;
+  font-weight: bold;
+  font-size: 30px;
+  margin-left: 0.25em;
+}
+
+.progress2-change-rate {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+  position: absolute;
+  right: 5%;
+  top: 60%;
+  color: var(--progress2-change-rate-color, #FFFFFF);
+
+}
+
+.progress2-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  right: 6%;
+  top: 80%;
+}
+
+.progress2-icon {
+  width: 20px;
+  height:20px;
+  margin-left: 0;
+}
+
+/*//=======================================================================================
+// 3840 x 2160 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px){
+
+.progress2-wrapper {
+  width: 48%;
+  height: 37.5%;
+  min-width: 700px;
+  min-height: 599px;
+  max-width: 888px;
+  max-height: 678px;
+  margin-bottom: 1%;
+  background: #141A27;
+  border-radius: 8px;
+  border: 2px solid #142433ff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: relative;
+
+}
+
+
+.progress2-title {
+  color: #B4B8BD;
+  font-size: 90px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin: 0;
+  margin-left: 0.7em;
+  margin-top: 0.4em;
+}
+
+
+.progress2-amount {
+  position: absolute;
+  right: 6%;           /* 오른쪽 기준 좌표 고정 */
+  top: 26%;               /* 필요시 위치 조정 */
+  color: #FFFFFF;
+  font-size: 140px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+
+  transform-origin: right;  /* 변형 기준점 오른쪽 끝 */
+  display: inline-block;   /* inline 대신 block 특성 부여 */
+  white-space: nowrap;     /* 줄바꿈 방지 */
+}
+
+
+.progress2-amount-unit {
+  color: #B4B8BD;
+  font-weight: bold;
+  font-size: 60px;
+  margin-left: 0.25em;
+}
+
+.progress2-change-rate {
+  font-size: 70px;
+  font-weight: bold;
+  margin: 0;
+  position: absolute;
+  right: 5%;
+  top: 60%;
+  color: var(--progress2-change-rate-color, #FFFFFF);
+}
+
+.progress2-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  right: 6%;
+  top: 80%;
+}
+
+.progress2-icon {
+  width: 40px;
+  height:40px;
+  margin-left: 0;
+}
+
+}
+
+/*//=======================================================================================
+// 5120 x 2880 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+@media(min-width:5119px){
+.progress2-wrapper {
+  width: 48%;
+  height: 37.5%;
+  min-width: 1100px;
+  min-height: 820px;
+
+  margin-bottom: 1%;
+  background: #141A27;
+  border-radius: 24px;
+  border: 2px solid #142433ff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: relative;
+
+}
+
+
+.progress2-title {
+  color: #B4B8BD;
+  font-size: 140px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin: 0;
+  margin-left: 0.7em;
+  margin-top: 0.4em;
+}
+
+
+.progress2-amount {
+  position: absolute;
+  right: 6%;           /* 오른쪽 기준 좌표 고정 */
+  top: 26%;               /* 필요시 위치 조정 */
+  color: #FFFFFF;
+  font-size: 190px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+
+  transform-origin: right;  /* 변형 기준점 오른쪽 끝 */
+  display: inline-block;   /* inline 대신 block 특성 부여 */
+  white-space: nowrap;     /* 줄바꿈 방지 */
+}
+
+
+.progress2-amount-unit {
+  color: #B4B8BD;
+  font-weight: bold;
+  font-size: 110px;
+  margin-left: 0.25em;
+}
+
+.progress2-change-rate {
+  font-size: 120px;
+  font-weight: bold;
+  margin: 0;
+  position: absolute;
+  right: 5%;
+  top: 58%;
+  color: var(--progress2-change-rate-color, #FFFFFF);
+}
+
+.progress2-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 100px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  right: 6%;
+  top: 80%;
+}
+
+.progress2-icon {
+  width: 80px;
+  height:80px;
+  margin-left: 0;
+}
+
+    
+}
+
+
+
+
+
+/* 퍼센트 값 팝업 애니메이션 */
+@keyframes pop {
+  0% { transform: scale(0.7); opacity: 0; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop {
+  display: inline-block;
+  animation: pop 0.7s ease-out;
+}
+
+/* 증감 아이콘 바운스 애니메이션 */
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  25% { transform: translateY(-3px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(-2px); }
+  100% { transform: translateY(0); }
+}
+
+.animate-bounce {
+  display: inline-block;
+  animation: bounce 1.2s ease-in-out infinite;
+}
+

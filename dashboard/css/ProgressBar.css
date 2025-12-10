@@ -1,0 +1,106 @@
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: Progress Bar Component CSS 스타일(Component)
+ *                       - 진행률 바 스타일                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+ /*//=======================================================================================
+// 1920 x 1080 해상도
+//---------------------------------------------------------------------------------------*/
+.progress-container {
+  width: 90%;
+  height: 9%;
+  margin-left: 1.15em;
+  margin-top: 2.5em;
+  background-color: #ddd;
+  border-radius: 1em;
+  overflow: hidden;
+  position: absolute;
+  top:68%;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: clamp(12px, 0.8vw, 90px);
+  transition: width 3s ease-in-out;
+}
+ /*//=======================================================================================
+// 3840 x 2160 해상도 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px){
+.progress-container {
+  width: 90%;
+  height: 9%;
+  margin-left: 2em;
+  margin-top: 6em;
+  background-color: #ddd;
+  border-radius: 1.5em;
+  overflow: hidden;
+  position: absolute;
+  top:68%;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: clamp(12px, 0.8vw, 90px);
+  transition: width 3s ease-in-out;
+}
+
+
+}
+
+ /*//=======================================================================================
+// 5120 x 2880 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:5119px){
+.progress-container {
+  width: 90%;
+  height: 9%;
+  margin-left: 2em;
+  margin-top: 6em;
+  background-color: #ddd;
+  border-radius: 2em;
+  overflow: hidden;
+  position: absolute;
+  top:68%;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: clamp(12px, 0.8vw, 90px);
+  transition: width 3s ease-in-out;
+}
+
+
+}

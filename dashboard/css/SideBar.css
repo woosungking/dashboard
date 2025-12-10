@@ -1,0 +1,200 @@
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: Side Bar Component CSS 스타일(Component)
+ *                       - 사이드바 스타일                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+ /*//=======================================================================================
+// 1920 x 1080 해상도
+//---------------------------------------------------------------------------------------*/
+.sidebar {
+  width: 220px;
+  height: 90%;
+  margin-top: 100px;
+  /* background-color: #061526; */
+  background-color: #040F1B;
+  position: fixed;
+  top: 1px;
+  left: 0; /* 기본은 열려 있을 때 위치 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+  transition: left 0.3s ease;
+  z-index: 998;
+}
+
+.sidebar.closed {
+  left: -220px; /* 닫혔을 때 위치 */
+}
+
+.sidebar-trigger {
+  height: 100%;
+  width: 5%;
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 999;
+  /* background-color: #11243A; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.menu-item {
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  color: #B4B8BD;
+  font-weight: bold;
+  border-bottom: 1px solid #0D2033;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar.open .menu-item {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+
+ /*//=======================================================================================
+// 3840 x 2160 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px){
+
+.sidebar {
+  width: 440px;
+  height: 90%;
+  margin-top: 170px;
+  /* background-color: #061526; */
+  background-color: #0D121A;
+  position: fixed;
+  top: 1%;
+  left: 0; /* 기본은 열려 있을 때 위치 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+  transition: left 0.3s ease;
+  z-index: 998;
+}
+
+.sidebar.closed {
+  left: -10%; /* 닫혔을 때 위치 */
+}
+
+.sidebar-trigger {
+  height: 100%;
+  width: 2%;
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 999;
+  /* background-color: #11243A; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.menu-item {
+  font-size: 32px;
+  width: 100%;
+  padding: 24px 0;
+  text-align: center;
+  color: #B4B8BD;
+  font-weight: bold;
+  border-bottom: 8px solid #0D2033;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar.open .menu-item {
+  opacity: 1;
+  transform: translateX(0);
+}
+}
+
+ /*//=======================================================================================
+// 5120 x 2880 해상도
+//---------------------------------------------------------------------------------------*/
+
+@media(min-width:5119px){
+.sidebar {
+  width: 640px;
+  height: 90%;
+  margin-top: 5.55%;
+  /* background-color: #061526; */
+  background-color: #0D121A;
+  position: fixed;
+  top: 0%;
+  left: 0; /* 기본은 열려 있을 때 위치 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+  transition: left 0.3s ease;
+  z-index: 998;
+}
+
+.sidebar.closed {
+  left: -10%; /* 닫혔을 때 위치 */
+}
+
+.sidebar-trigger {
+  height: 100%;
+  width: 2%;
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 999;
+  /* background-color: #11243A; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.menu-item {
+  font-size: 64px;
+  width: 100%;
+  padding: 24px 0;
+  text-align: center;
+  color: #B4B8BD;
+  font-weight: bold;
+  border-bottom: 8px solid #0D2033;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar.open .menu-item {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+}

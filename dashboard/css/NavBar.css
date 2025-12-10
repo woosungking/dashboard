@@ -1,0 +1,257 @@
+
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: DashBoard Page CSS 스타일(Page)
+ *                       - 반응형 스타일 적용 
+                            * 1920 x 1080
+                            * 3840 x 2160
+                            * 5120 x 2880                                                                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+/*//=======================================================================================
+// 1920 x 1080 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+
+/* NavBar Frame */
+.nav-bar {
+  width: 100%;
+  left: 0;
+  top: 0;
+  position: fixed; /* 필요에 따라 absolute로 바꿀 수 있음 */
+  background-color: #0D121A;
+  height: 95.3px;
+  min-height: 95.3px;
+  z-index: 100;
+}
+/* NavBar Inner Frame(병원로고,제목,시간 등을 담는 요소) */
+.nav-inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+  padding: 0 16px;
+}
+
+.logo {
+  width: 288px;
+  height: 79px;
+  position: fixed;
+  top: 16px;
+  margin-left: 16px;
+  transform: translate(0, 0);
+}
+/* 브랜드 로고 및 텍스트 컨테이너 */
+.brand {
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px; 
+}
+
+.brand-texts {
+  margin-left: 350px;
+  margin-top: 30px;
+  left: 50%;
+  line-height: 1;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+
+.small-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+/* 현재 시간 표시 */
+.time {
+  position: absolute;
+  top: 25%;
+  right: 2%;
+  color: #B4B8BD;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.time-extended {
+  font-size: 18px;
+  top: 53%;
+}
+
+/*//=======================================================================================
+ // 3840 x 2,160 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px) {
+ .nav-bar {
+  width: 100%;
+  left: 0;
+  top: 0;
+  position: fixed; /* 필요에 따라 absolute로 바꿀 수 있음 */
+  background-color: #0D121A;
+  height: 225px;
+  min-height: 95.3px;
+  z-index: 100;
+}
+
+.nav-inner {
+  max-width: 4267px;
+  height: 100%;
+  position: relative;
+  left: 0;
+  padding: 0 16px;
+}
+
+.logo {
+  width: 588px;
+  height: 158px;
+  position: fixed;
+  top: 5px;
+  margin-left: 16px;
+  transform: translate(0, 0);
+}
+
+
+.brand {
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px; 
+}
+
+.brand-texts {
+  margin-left: 650px;
+  margin-top: 30px;
+  left: 50%;
+  line-height: 1;
+}
+
+.title {
+  margin: 0;
+  font-size: 56px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+
+.small-title {
+  margin: 0;
+  font-size: 40px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+
+.time {
+  position: absolute;
+  top: 25%;
+  right: 1%;
+  color: #B4B8BD;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.time-extended {
+  font-size: 36px;
+  top: 50%;
+}
+}
+
+/*//=======================================================================================
+ // 5120 x 2,880 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:5119px) {
+ .nav-bar {
+  width: 100%;
+  left: 0;
+  top: 0;
+  position: fixed; /* 필요에 따라 absolute로 바꿀 수 있음 */
+  background-color: #0D121A;
+  height: 225px;
+  min-height: 95.3px;
+  z-index: 100;
+}
+
+.nav-inner {
+  max-width: 5120px;
+  height: 100%;
+  position: relative;
+  left: 0;
+  padding: 0 16px;
+}
+
+.logo {
+  width: 688px;
+  height: 258px;
+  position: fixed;
+  top: 5px;
+  margin-left: 16px;
+  transform: translate(0, 0);
+}
+
+
+.brand {
+  position: absolute;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px; 
+}
+
+.brand-texts {
+  margin-left: 800px;
+  margin-top: 70px;
+  left: 50%;
+  line-height: 1;
+}
+
+.title {
+  margin: 0;
+  font-size: 76px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+
+.small-title {
+  margin: 0;
+  font-size: 60px;
+  font-weight: bold;
+  color: #B4B8BD;
+}
+
+.time {
+  position: absolute;
+  top: 25%;
+  right: 1%;
+  color: #B4B8BD;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.time-extended {
+  font-size: 56px;
+  top: 58%;
+}
+}
+
+

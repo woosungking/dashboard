@@ -1,0 +1,155 @@
+
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: DashBoard Page CSS 스타일(Page)
+ *                       - 반응형 스타일 적용 
+                            * 1920 x 1080
+                            * 3840 x 2160
+                            * 5120 x 2880                                                                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+
+/*//=======================================================================================
+ // 1920 x 1080 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+
+ /* 카트, 진행률 카드 박스 */
+.progress-section {
+  width: 45%;
+  height: 81.5%;
+  min-width: 714px;
+  min-height: 613px;
+  max-width: 1014px;
+  max-height: 913px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  row-gap: 3px;
+  margin-left: 1%;
+  margin-top: 108px;
+
+}
+/* 차트 박스 */
+.chart-section {
+  width: 60%;
+  height: 81.5%;
+  min-width: 714px;
+  min-height: 613px;
+  max-width: 1014px;
+  max-height: 913px;
+  
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: flex-start;
+  margin-top: 108px;
+}
+
+/*//=======================================================================================
+ // 3840 x 2,160 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px){
+/* 공통 박스 스타일 */
+.progress-section {
+  max-width: none;
+  min-width: none; 
+  min-height: none;
+  max-height: none; /* 상속 문제로 인한 제거*/
+  width: 45%;
+  height: 75%;
+  max-width: 1745px;
+  min-width: 1561px; 
+  min-height: 1620px;
+  max-height: 1800px;
+
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  row-gap: 3px;
+  margin-left: 2%;
+  margin-top: 230px;
+}
+
+.chart-section {
+  max-width: none;
+  min-width: none; 
+  min-height: none;
+  max-height: none; /* 상속 문제로 인한 제거*/
+  width: 58%;
+  height: 70%;
+  max-width: 2279px;
+  min-width: 2179px; 
+  min-height: 1512px;
+  max-height: 1680px; /* 상속 문제로 인한 제거*/
+
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: flex-start;
+  margin-top: 230px;
+}
+
+}
+
+
+
+/*//=======================================================================================
+ // 5120 x 2,880 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:5119px){
+/* 공통 박스 스타일 */
+.progress-section {
+  max-width: none;
+  min-width: none; 
+  min-height: none;
+  max-height: none; /* 상속 문제로 인한 제거*/
+  width: 45%;
+  height: 75%;
+
+  min-width: 2304px; 
+  min-height: 2160px;
+  max-width: 2304px;
+  max-height: 2160px; /* 상속 문제로 인한 제거*/
+
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  row-gap: 3px;
+  margin-left: 1%;
+  margin-top: 280px;
+}
+
+.chart-section {
+  max-width: none;
+  min-width: none; 
+  min-height: none;
+  max-height: none; /* 상속 문제로 인한 제거*/
+  width: 58%;
+  height: 70%;
+
+  min-width: 2379px; 
+  min-height: 1680px;
+
+
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: flex-start;
+  margin-top: 280px;
+}
+
+}

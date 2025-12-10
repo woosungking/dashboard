@@ -1,0 +1,273 @@
+.color-gray{
+    color: #9b9b9b;
+    font-weight: bold;
+    font-size: 14px;   
+}
+
+.color-dark{
+    color: #222222;
+    font-weight: bold;
+}
+.card-frame {
+  width: 45%;
+  height: 85%;
+  padding: 10px;
+  margin-top: 75px;
+  margin-left: 3em;
+  margin-right: 10px;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+  border-radius: 10px;
+
+  
+  background: #EFF0F2;
+  border: 1px solid #bfcfeb;
+  /* 입체감 */
+  box-shadow:
+    0 4px 8px rgba(0,0,0,0.12),
+    0 10px 20px rgba(0,0,0,0.08),
+    inset 0 0 6px rgba(255,255,255,0.6);
+
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+  /* hover 시 살짝 떠있는 느낌 */
+}
+.card-frame:hover {
+  box-shadow:
+    0 8px 16px rgba(0,0,0,0.15),
+    0 12px 24px rgba(0,0,0,0.1),
+    inset 0 0 6px rgba(255,255,255,0.6);
+  transform: translateY(-3px);
+}
+.card-pagination-frame{
+  background-color: #3f7aeb;
+  width: 100%;
+  height: 88%;
+  background-color: #f0f0f0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+  border-radius: 16px;
+
+  /* ----- 여기부터 입체감만 추가한 부분 ----- */
+  box-shadow:
+    0 4px 8px rgba(0,0,0,0.12),
+    0 10px 20px rgba(0,0,0,0.08),
+    inset 0 0 6px rgba(255,255,255,0.6); 
+  transition: box-shadow 0.3s ease;
+
+}
+/* 카드 박스 기본 */
+.card-box {
+  width: 95%;
+  height: 80px;
+  background: #fff;
+  border: 1px solid #acacac;
+  border-radius: 10px;
+  padding: 14px 18px 25px;
+  margin-top: 5px; 
+  font-family: "Noto Sans KR", sans-serif;
+
+  /* 입체감 */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.08), inset 0 1px 3px rgba(255,255,255,0.4);
+  transition: transform 0.2s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+  position: relative;
+}
+
+/* 카드 박스 호버 */
+.card-box:hover {
+  transform: translateY(-3px) scale(1.02); /* 살짝 떠서 확대 */
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15), inset 0 1px 4px rgba(255,255,255,0.5);
+  border-color: #4c8fff; /* 포인트 색상 강조 */
+  background-color: #e6f0ff;
+}
+
+/* 카드 안쪽 컬러 라인 효과 */
+.card-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+  background: #4c8fff; /* 포인트 하늘색 */
+  opacity: 0; /* 평상시 보이지 않음 */
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.card-box:hover::before {
+  opacity: 1;
+  transform: scaleY(1); /* hover 시 라인 강조 */
+}
+
+/* 텍스트 컬러 변화 */
+.card-box:hover .color-gray {
+  color: #6666ff; /* 하늘색 계열 포인트 */
+  font-weight: bold;
+}
+
+.card-box:hover .color-dark {
+  color: #222222;
+  font-weight: 700;
+}
+
+.row-line {
+  display: flex;
+  flex: 1;              /* 같은 비율로 늘어나도록 */
+  min-width: 0;          /* 내용 넘칠 때 줄바꿈 방지 */
+  align-items: center;
+  width: 100%;
+  margin-bottom: 8px;
+
+}
+
+.row-line-first-line {
+  border-bottom: 2px solid gray;
+  padding-bottom: 6px;
+
+}
+
+.row-line-first-line-ins-num-wrapper{
+  padding-right: 1.4em;
+}
+.row-line-first-line-accp-num-wrapper{
+    padding-right: 5em;
+}
+.row-line-first-line-scan-ctn-wrapper{
+  padding-right: 3.5em;
+}
+
+.row-line-second-line{
+  display: flex;
+  gap: 3vw;
+}
+.row-line-third-line{
+  display: flex;
+  gap:2vw;
+}
+
+
+/* 접수번호 약간 오른쪽 */
+.row-line-accp-num {
+  padding-left: 1.2em;;  
+}
+
+/* 스캔율 오른쪽 끝 */
+.row-line-scan-ctn {
+
+}
+
+/* 스캔율 텍스트 */
+.row-line-scan-ctn {
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.row-line-third-line-insnm{
+    padding-left: 1.4em;
+}
+
+/* 텍스트 기본 스타일 */
+.row-line p {
+  margin: 0;
+  font-size: 14px; 
+  font-weight: 500;
+  color: #666666;
+}
+
+.row-line span {
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* IMS 버튼 스타일 */
+.ims-btn {
+  margin-left: 6px;
+  padding: 2px 20px;
+
+  background: #4c8fff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+
+  font-size: 12px; 
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.18s;
+}
+
+.ims-btn:hover {
+  background: #3f7aeb;
+}
+
+.ims-btn:active {
+  background: #336ad0;
+}
+
+
+.page-title-container {
+    width: 100%;
+    position: relative;
+    display: inline-block;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-left: 5px;
+    border-radius: 8px; /* 살짝 줄임 */
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.page-title-container::before {
+    content: '';
+    position: absolute;
+    top: -6px;  /* 기존 -10px → 작게 */
+    left: -6px;
+    width: calc(100% + 12px); /* 기존 20px → 줄임 */
+    height: calc(100% + 12px);
+    border-radius: 20px; /* 기존 25px → 작게 */
+    background: rgba(76, 143, 255, 0.06); /* 살짝 연하게 */
+    z-index: -1;
+    filter: blur(10px); /* 기존 15px → 줄임 */
+}
+
+.page-title-container:hover {
+    transform: translateY(-2px); /* 기존 -3px → 살짝만 */
+}
+
+.page-title-text {
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 1.2rem; /* 기존 3rem → 작게 */
+    font-weight: 900;
+    
+    white-space: nowrap; 
+    color: #357ae8;
+    letter-spacing: 1.5px; /* 기존 2px → 조금 줄임 */
+    background: #555;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.status-wait { background-color: #dc3545; }
+.status-complete { background-color: #28a745; }
+.status-progress { background-color: #4c8fff; }
+.scan-status-chip {
+    width: 100px;
+    text-align: center;
+    background-color: #4c8fff;
+    padding: 3px 0px;
+    border-radius: 5px;
+    font-size: 14px !important ; 
+    color: white;
+    font-weight: bold;
+    position: absolute;
+    right: 3.5%;
+    top: 7%;
+}

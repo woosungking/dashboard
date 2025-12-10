@@ -1,0 +1,196 @@
+/* modal.css */
+
+/* 모달 오버레이 (배경) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65); /* 조금 더 어둡게 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(3px); /* 배경 블러로 입체감 */
+}
+
+/* 모달 내용 컨테이너 */
+.modal-content {
+    background: linear-gradient(145deg, #ffffff, #f3f3f3); /* 미묘한 그라데이션 */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35), 0 8px 15px rgba(0, 0, 0, 0.25); /* 입체적 그림자 */
+    width: 60%;
+    height: 90%;
+    z-index: 1001;
+    position: relative;
+    overflow-y: hidden;
+
+    box-sizing: border-box;
+    border: 1px solid #d0d0d0;
+}
+
+/* 모달 헤더 */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.modal-header h3 {
+    font-size: 22px;
+    color: #222;
+}
+
+/* 닫기 버튼 */
+.modal-close-btn {
+    background: #ff5c5c;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.modal-close-btn:hover {
+    background: #e03b3b;
+    transform: scale(1.1);
+}
+
+
+
+/* 상세 정보 테이블 */
+.detail-table,
+.second-detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    table-layout: fixed;
+    word-break: break-word;
+    background: #fafafa;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+.detail-table tr,
+.second-detail-table tr {
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* 레이블(항목명) */
+.label-col {
+    width: 20%;
+    background-color: #f0f4f8;
+    font-weight: bold;
+    padding: 12px 15px;
+    text-align: left;
+    color: #333;
+    border-right: 1px solid #e0e0e0;
+    white-space: normal;
+}
+
+/* 값 컬럼 */
+.value-col {
+    width: 30%;
+    padding: 12px 15px;
+    text-align: left;
+    color: #444;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    background-color: #fff;
+}
+
+/* 행 호버 효과 */
+.detail-table tr:hover,
+.second-detail-table tr:hover {
+    background-color: #f5faff;
+}
+
+/* 확장 정보 영역 */
+.edit-section {
+    padding: 15px;
+    border: 1px dashed #bbb;
+    border-radius: 6px;
+    margin-top: 15px;
+    background-color: #fcfcfc;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+.edit-section h4 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.edit-section p {
+    font-size: 14px;
+    color: #555;
+    background-color: #f4f4f4;
+    padding: 8px;
+    border-radius: 4px;
+    word-break: break-word;
+}
+
+/* 버튼 */
+.edit-btn {
+    padding: 6px 14px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit-btn:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+}
+
+/* 모달 푸터 */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 15px;
+}
+
+/* 닫기 버튼 */
+.close-btn {
+    padding: 8px 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* 테이블 세로 정렬 */
+.detail-table td,
+.second-detail-table td {
+    vertical-align: top;
+}
+
+/* 두 번째 테이블 마진 */
+.second-detail-table {
+    margin-top: 20px;
+}

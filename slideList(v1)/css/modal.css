@@ -1,0 +1,120 @@
+/* modal.css */
+
+/* 모달 오버레이 (배경) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* 모달 내용 컨테이너 */
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 70%;
+    
+    z-index: 1001;
+    position: relative;
+}
+
+/* 모달 헤더 */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 닫기 버튼 */
+.modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* 상세 정보 테이블 */
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.detail-table tr {
+    border-bottom: 1px solid #eee;
+}
+
+.detail-table tr:first-child {
+    border-top: none;
+}
+
+/* 레이블(항목명) */
+.label-col {
+    width: 25%;
+    background-color: #f7f7f7;
+    font-weight: bold;
+    padding: 10px 15px;
+    text-align: left;
+    color: #444;
+    border-right: 1px solid #eee;
+}
+
+/* 값 컬럼 */
+.value-col {
+    width: 25%;
+    padding: 10px 15px;
+    text-align: left;
+    color: #333;
+}
+
+/* 확장 정보 영역 */
+.edit-section {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+}
+
+.edit-section h4 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.edit-btn {
+    padding: 6px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 모달 푸터 */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.close-btn {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}

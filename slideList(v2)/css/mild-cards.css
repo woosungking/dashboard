@@ -1,0 +1,331 @@
+.slide-card-frame {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  justify-content: flex-start;
+  row-gap: 8em;
+  width: 50%;
+  height: 85%;
+  margin: 0;
+  margin-right: 3em;
+  margin-top: 75px;
+  padding: 10px;
+  border: 1px solid #bfcfeb;
+  
+  /* 은은한 하늘색 배경 */
+ 
+
+  /* 그림자와 둥근 모서리로 입체감 */
+  border-radius: 10px;
+  box-shadow:
+    0 6px 12px rgba(0,0,0,0.12),
+    0 14px 28px rgba(0,0,0,0.08),
+    inset 0 0 8px rgba(255,255,255,0.5);
+
+  /* 스크롤 */
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+
+  /* 부드러운 전환 */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* hover 시 카드 컨테이너가 살짝 떠 있는 느낌 */
+.slide-card-frame:hover {
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.15),
+    0 18px 36px rgba(0,0,0,0.1),
+    inset 0 0 8px rgba(255,255,255,0.5);
+  transform: translateY(-3px);
+}
+
+.slide-title-container{
+    font-family: "Noto Sans KR", sans-serif;
+    letter-spacing: 1.5px;
+    margin-top: 3px;
+    position:fixed;
+}
+/* =============================================
+   Swiper 카드 컨테이너
+   ============================================= */
+.swiper-cards-container {
+    background-color: #f0f0f0;
+  --swiper-cards-offset-rotate: 1px !important;
+  --swiper-cards-offset-scale: 0.015 !important;
+  --swiper-cards-offset-opacity: 1 !important; /* 투명도 1로 */
+  --swiper-cards-offset-distance: 10px !important;
+}
+
+/* =============================================
+   카드 자체 스타일
+   ============================================= */
+.card {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #4c8fff;
+    border-left: 5px solid #4c8fff;
+    border-bottom: 2px solid #4c8fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    height: 200px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-green {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #9c9c9c;
+    border-left: 5px solid #1ed418;
+    border-bottom: 1px solid #9c9c9c;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+     padding-bottom: 190px;
+    height: 200px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-red {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #9c9c9c;
+    border-left: 5px solid #dc3545;
+    border-bottom: 1px solid #9c9c9c;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+     padding-bottom: 190px;
+    height: 200px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-blue {
+    background-color: #ffffff;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #9c9c9c;
+    border-left: 5px solid #4c8fff;
+    border-bottom: 1px solid #9c9c9c;
+    box-shadow: 0 4px 10px rgba(82, 82, 82, 0.08);
+    padding: 20px;
+    padding-bottom: 190px;
+    height: 200px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+.swiper-slide {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* =============================================
+   카드 헤더
+   ============================================= */
+.card-header {
+    font-family: "Noto Sans KR", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 10px;
+}
+
+.barcode-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #111;
+}
+
+/* 상태 칩 */
+.status-chip {
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 0.6em;
+    color: white;
+    font-weight: bold;
+}
+
+.status-wait { background-color: #dc3545; }
+.status-complete { background-color: #28a745; }
+.status-progress { background-color: #4c8fff; }
+
+/* =============================================
+   상세 정보 행
+   ============================================= */
+.detail-row {
+    font-family: "Noto Sans KR", sans-serif;
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 0.8em;
+}
+
+.detail-column {
+    flex: 1;                /* 한 줄에 균등 분배 */
+    min-width: 0;           /* overflow 제대로 작동하게 */
+}
+
+.detail-label-size {
+    font-size: 1.0em;
+}
+
+.detail-label-block-name {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 1.5em;
+}
+
+.detail-dye-name {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 4em;
+    
+}
+
+.detail-label-specimen-name {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 1.5em;
+}
+
+
+.detail-label-specimen-code {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 2.9em;
+}
+
+
+.detail-label-analysis-type {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 0.5em;
+}
+
+.detail-label-morphometry-code {
+    
+    flex: 0 0 100px;
+    font-weight: bold;
+    color: #666;
+    margin-right: 0.5em;
+}
+
+.detail-label-ins-type {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 0.5em;
+}
+
+.detail-label-del-type {
+    
+    flex: 0 0 100px;        /* 라벨 고정 너비 */
+    font-weight: bold;
+    color: #666;
+    margin-right: 0.5em;
+}
+
+
+.detail-value {
+    flex: 1;                /* 남은 공간 차지 */
+    font-weight: bold;
+    font-size: 12px;
+    color: #333;
+    overflow: hidden;
+    text-overflow: ellipsis; /* 긴 값은 ... 처리 */
+    white-space: nowrap;
+}
+
+
+
+/* =============================================
+   상세 정보 행(개별 컬럼 값 스타일)
+   ============================================= */
+
+.block-name { /* 블록명 */ }
+.stain-name { /* 염색명 */ }
+.specimen-name { /* 검체명 */ }
+.specimen-code { /* 검체코드 */ }
+.analysis-type { /* 분석타입 */ }
+.morphometry-code { /* 형태계측 코드 */ }
+.morphometry-btn {
+  width: 70px;
+  padding: 3px 6px;
+  margin-left: 0.6em;
+  background: #838383;   
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+
+  font-size: 8px;
+  font-weight: 600;
+  text-shadow: 0 1px 1px rgba(12, 11, 11, 0.2);
+
+  /* 살짝 그림자만 줘서 입체감 */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+
+  display: inline-flex;      
+  align-items: center;       
+  justify-content: center;    
+  vertical-align: 20%;     
+}
+
+.morphometry-btn:hover {
+  background: #4f91fc;          /* 호버 색상 변화 */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  transform: translateY(-1px);  /* 살짝 올라감 */
+}
+
+.morphometry-btn:active {
+  transform: translateY(1px);   /* 눌린 느낌 */
+  box-shadow: 0 1px 2px rgba(0,0,0,0.25);
+}
+
+
+.insert-time { /* 삽입시간 */ }
+.delete-time { /* 삭제시간 */ }
+.barcode-value { 
+    font-size: 15px;
+ }

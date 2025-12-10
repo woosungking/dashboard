@@ -1,0 +1,128 @@
+
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: Line 차트 CSS 스타일(ChartJS)
+ *                       - 반응형 스타일 적용 
+                            * 1920 x 1080
+                            * 3840 x 2160
+                            * 5120 x 2880                                                                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+
+/*//=======================================================================================
+ // 1920 x 1080 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+
+/*  Multi Axis Line Chart를 담는 컨테이너 CSS 스타일 */
+.multi-axis-chart-wrapper {
+  width: 48%;
+  height: 52%;
+  min-width: 445px;
+  min-height: 393px;
+  margin: 0;
+  border: 2px solid #142433ff;
+  border-radius: 12px;
+  background: #141A27;
+  /* CSS 변수 사용 */
+  /*랜더링 할 페이지에서 변수로 받아쓰기 위함*/
+  margin-left: var(--chart-margin-left, initial); 
+  margin-right: var(--chart-margin-right, initial);
+  margin-top: var(--chart-margin-top, initial);
+  margin-bottom: var(--chart-margin-bottom, initial);
+}
+
+/* Multi Axis Line Chart 제목 스타일 */
+.multi-axis-chart-title {
+  font-size: 25px;
+  font-weight: bold;
+  text-align: left;
+  color: #B4B8BD;
+  margin-top: 2.3em;
+  margin-bottom: 0.3em;
+  margin-left: 1em;
+  width: 100%;
+}
+
+
+/*//=======================================================================================
+ // 3840 x 2,160 해상도
+//---------------------------------------------------------------------------------------*/
+
+@media(min-width:3839px){
+/*  Multi Axis Line Chart를 담는 컨테이너 CSS 스타일 */ 
+.multi-axis-chart-wrapper {
+  width: 48%;
+  height: 61%;
+  min-width: 1032px;
+  min-height: 926px;
+  max-width: 1144px;
+  max-height: 1027px;
+  margin: 0;
+  border: 2px solid #142433ff;
+  border-radius: 24px;
+  background: #141A27;
+  margin-left: var(--chart-margin-left, initial);
+  margin-right: var(--chart-margin-right, initial);
+  margin-top: var(--chart-margin-top, initial);
+  margin-bottom: var(--chart-margin-bottom, initial);
+}
+/* Multi Axis Line Chart 제목 스타일 */
+.multi-axis-chart-title {
+  font-size: 50px;
+  font-weight: bold;
+  text-align: left;
+  color: #B4B8BD;
+  margin-top: 3em;
+  margin-bottom: 0.8em;
+  margin-left: 1em;
+  width: 100%;
+}
+}
+
+/*//=======================================================================================
+ // 5120 x 2,880 해상도
+//---------------------------------------------------------------------------------------*/
+
+@media(min-width:5119px){
+/*  Multi Axis Line Chart를 담는 컨테이너 CSS 스타일 */ 
+.multi-axis-chart-wrapper {
+
+  width: 48%;
+  height: 61%;
+  min-width: 1331px;
+  min-height: 1240px;
+  max-width: 1144px;
+  max-height: 1027px;
+  margin: 0;
+  border: 2px solid #142433ff;
+  border-radius: 25px;
+  background: #141A27;
+  margin-left: var(--chart-margin-left, initial);
+  margin-right: var(--chart-margin-right, initial);
+  margin-top: var(--chart-margin-top, initial);
+  margin-bottom: var(--chart-margin-bottom, initial);
+}
+/* Multi Axis Line Chart 제목 스타일 */
+.multi-axis-chart-title {
+  font-size: 70px;
+  font-weight: bold;
+  text-align: left;
+  color: #B4B8BD;
+  margin-top: 2em;
+  margin-bottom: 0.8em;
+  margin-left: 1em;
+  width: 100%;
+}
+
+}
+

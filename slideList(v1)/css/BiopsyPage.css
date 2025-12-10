@@ -1,0 +1,42 @@
+/* 전체 컨테이너 스타일 (밝은 모드) */
+.container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    /* 기본 글자색을 어둡게 설정 */
+    color: #333333;
+    /* 배경이 흰색이므로 컨테이너 자체의 배경색은 별도로 지정하지 않습니다. */
+}
+
+/* 제목 스타일 */
+.header-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center; 
+    /* 제목 글자색을 어둡게 설정 */
+    color: #333333;
+}
+
+.icon-dot {
+    /* 파란색 포인트 색상 유지 */
+    color: #007bff;
+    font-size: 30px;
+    margin-right: 20px;
+}
+
+/* 애니메이션/전환 스타일은 기능적이므로 색상 변경 없이 유지 */
+.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: auto;
+}
+
+.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+    position: absolute; 
+    width: 100%;
+}

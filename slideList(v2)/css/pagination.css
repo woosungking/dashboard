@@ -1,0 +1,70 @@
+/* --- 페이지네이션 컨테이너 --- */
+.indpection-pagination-container {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 1em;
+}
+
+/* --- 버튼 --- */
+.indpection-page-btn {
+  background: #ffffff; /* 연한 하늘색 배경 */
+  border: 1px solid #979797;
+  color: #979797; /* 진한 하늘색 글씨 */
+  border: none;
+  padding: 2px 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: "Noto Sans KR", sans-serif;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s ease-in-out;
+}
+
+/* 내부 그라디언트 포인트 */
+.indpection-page-btn::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: #FFFF;
+  background-size: 400% 400%;
+  filter: blur(6px);
+  opacity: 0;
+  transition: all 0.4s ease;
+  border-radius: 12px;
+  z-index: 0;
+}
+
+/* hover 효과 */
+.indpection-page-btn:hover {
+  color: #fff;
+  transform: translateY(-3px) scale(1.05);
+}
+
+.indpection-page-btn:hover::before {
+  opacity: 0.5;
+  animation: gradientMove 3s linear infinite;
+}
+
+/* 활성화 버튼 */
+.indpection-page-btn.active {
+  color: #fff;
+  background: linear-gradient(90deg, #4c8fff, #0569ff);
+
+  pointer-events: none;
+}
+
+/* 애니메이션 */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

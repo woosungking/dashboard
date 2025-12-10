@@ -1,0 +1,263 @@
+/***************************************************************************************  
+ * System Name		:	Himed
+ * Job Name 		:	
+ * File Name 		:  Dashboard.tsx
+ * Creator 	    :	
+ * Make Date 		:	2025-12-27
+ *                                                                                        
+ * Description  	: Progress Component CSS 스타일(Component)
+ *                       - 반응형 스타일 적용 
+                            * 1920 x 1080
+                            * 3840 x 2160
+                            * 5120 x 2880                                                                  
+ *--------------------------------------------------------------------------------------- 
+ * Modify Date     	Modifier  	Modify Description                                     
+ *--------------------------------------------------------------------------------------- 
+ * 2025-12-27        김우성   000000 디지털 병리 대시보드                                                                                      
+ *--------------------------------------------------------------------------------------- 
+ ****************************************************************************************/
+
+/*//=======================================================================================
+// 1920 x 1080 해상도(Default)
+//---------------------------------------------------------------------------------------*/
+.progress-wrapper {
+  width: 48%;
+  height: 34%;
+  min-width: 348px;
+  min-height: 212px;
+  background-color: #141A27;
+  border: 2px solid #142433ff;
+  border-radius: 12px;
+  position: relative;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+/* EX) 판독대기, 판독 완료 */
+.progress-title {
+  color: #B4B8BD;
+  font-size: 45px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  align-items: center;
+  margin-left: 0.65em;
+  margin-top: 0.45em;
+  margin-bottom: 0.5em;
+  position: relative; /* 절대 위치를 위한 기준 */
+  display: block;
+}
+
+/* 숫자 영역: 오른쪽 고정, 늘어나면 왼쪽으로 확장 */
+.progress-amount {
+  position: absolute;
+  right: 0.35em;               /* 필요시 값 조정 */
+  top: 100%;                  /* 이전 위치 유지 (중앙 이동 대신 고정) */
+  /* transform: translateY(-50%);  제거하여 위로 올라가는 현상 방지 */
+  white-space: nowrap;
+  text-align: right;
+  transform-origin: right;
+  color: white;
+  font-weight: bold;
+  font-size: 50px;
+  letter-spacing: 0;
+
+  line-height: 1;                     /* 세로 정렬 안정화 */
+  font-variant-numeric: tabular-nums; /* 숫자 자릿수 변경 시 폭 안정화 */
+  -webkit-font-feature-settings: "tnum" 1;
+  -moz-font-feature-settings: "tnum" 1;
+}
+
+/* 내부 조각들 */
+.progress-amount .amount-completed,
+.progress-amount .amount-total {
+  display: inline-block;
+  vertical-align: middle; /* 단위와 텍스트 수평 정렬 */
+  font-variant-numeric: tabular-nums; /* 안전하게 숫자 고정폭 적용 */
+}
+/* 단위는 인라인으로 붙음 */
+.progress-amount-unit{
+  font-size: 28px;
+  color: #B4B8BD;
+  margin-left: 0.25em;
+  vertical-align: baseline;
+}
+
+/* EX) (금일 ~ 2주간) */
+.progress-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  letter-spacing: -2px;
+  top:62%;
+  left: 52%;
+
+}
+
+/*//=======================================================================================
+// 3840 x 2160 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:3839px){
+.progress-wrapper {
+  width: 48%;
+  height: 37.5%;
+  min-width: 700px;
+  min-height: 599px;
+  max-width: 888px;
+  max-height: 678px;
+  background-color: #141A27;
+  border: 2px solid #142433ff;
+  border-radius: 12px;
+  position: relative;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+/* EX) 판독대기, 판독 완료 */
+.progress-title {
+  color: #B4B8BD;
+  font-size: 90px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  align-items: center;
+  margin-left: 0.65em;
+  margin-top: 0.45em;
+  margin-bottom: 0.5em;
+  position: relative; /* 절대 위치를 위한 기준 */
+  display: block;
+}
+
+/* 숫자 영역: 오른쪽 고정, 늘어나면 왼쪽으로 확장 */
+.progress-amount {
+  position: absolute;
+  right: 0.35em;               /* 필요시 값 조정 */
+  top: 120%;                  /* 이전 위치 유지 (중앙 이동 대신 고정) */
+  /* transform: translateY(-50%);  제거하여 위로 올라가는 현상 방지 */
+  white-space: nowrap;
+  text-align: right;
+  transform-origin: right;
+  color: white;
+  font-weight: bold;
+  font-size: 100px;
+  letter-spacing: 0;
+
+  line-height: 1;                     /* 세로 정렬 안정화 */
+  font-variant-numeric: tabular-nums; /* 숫자 자릿수 변경 시 폭 안정화 */
+  -webkit-font-feature-settings: "tnum" 1;
+  -moz-font-feature-settings: "tnum" 1;
+}
+
+/* 내부 조각들 */
+.progress-amount .amount-completed,
+.progress-amount .amount-total {
+  display: inline-block;
+  vertical-align: middle; /* 단위와 텍스트 수평 정렬 */
+  font-variant-numeric: tabular-nums; /* 안전하게 숫자 고정폭 적용 */
+}
+/* 단위는 인라인으로 붙음 */
+.progress-amount-unit{
+  font-size: 56px;
+  color: #B4B8BD;
+  margin-left: 0.25em;
+  vertical-align: baseline;
+}
+
+/* EX) (금일 ~ 2주간) */
+.progress-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 50px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  letter-spacing: -2px;
+  top:62%;
+  left: 52%;
+
+}
+
+}
+
+/*//=======================================================================================
+// 5120 x 2880 해상도
+//---------------------------------------------------------------------------------------*/
+@media(min-width:5119px){
+.progress-wrapper {
+  width: 48%;
+  height: 37.5%;
+  min-width: 1100px;
+  min-height: 820px;
+
+  background-color: #141A27;
+  border: 2px solid #142433ff;
+  border-radius: 24px;
+  position: relative;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+/* EX) 판독대기, 판독 완료 */
+.progress-title {
+  color: #B4B8BD;
+  font-size: 140px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  align-items: center;
+  margin-left: 0.65em;
+  margin-top: 0.45em;
+  margin-bottom: 0.5em;
+  position: relative; /* 절대 위치를 위한 기준 */
+  display: block;
+}
+
+/* 숫자 영역: 오른쪽 고정, 늘어나면 왼쪽으로 확장 */
+.progress-amount {
+  position: absolute;
+  right: 0.5em;               /* 필요시 값 조정 */
+  top: 105%;                  /* 이전 위치 유지 (중앙 이동 대신 고정) */
+  /* transform: translateY(-50%);  제거하여 위로 올라가는 현상 방지 */
+  white-space: nowrap;
+  text-align: right;
+  transform-origin: right;
+  color: white;
+  font-weight: bold;
+  font-size: 150px;
+  letter-spacing: 0;
+
+  line-height: 1;                     /* 세로 정렬 안정화 */
+  font-variant-numeric: tabular-nums; /* 숫자 자릿수 변경 시 폭 안정화 */
+  -webkit-font-feature-settings: "tnum" 1;
+  -moz-font-feature-settings: "tnum" 1;
+}
+
+/* 내부 조각들 */
+.progress-amount .amount-completed,
+.progress-amount .amount-total {
+  display: inline-block;
+  vertical-align: middle; /* 단위와 텍스트 수평 정렬 */
+  font-variant-numeric: tabular-nums; /* 안전하게 숫자 고정폭 적용 */
+}
+/* 단위는 인라인으로 붙음 */
+.progress-amount-unit{
+  font-size: 86px;
+  color: #B4B8BD;
+  margin-left: 0.25em;
+  vertical-align: baseline;
+}
+
+/* EX) (금일 ~ 2주간) */
+.progress-prev-week-sum {
+  color: #B4B8BD;
+  font-size: 80px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  letter-spacing: -10px;
+  top:62%;
+  left: 52%;
+
+}
+
+
+    
+}

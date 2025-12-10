@@ -1,0 +1,135 @@
+/* --- 검색 박스 --- */
+.search-box {
+  position: absolute;
+  display: flex;
+  width: 95%;
+  height: 60px;
+  margin: auto;
+  gap: 20px;
+  border: 1px solid #bfcfeb;        /* 포인트 색상 테두리 */
+  border-radius: 12px;
+  background: #ffffff; /* 입체감 그라데이션 */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08), 0 0 0 2px rgba(76, 143, 255, 0.15); /* 그림자 + 하이라이트 */
+  font-family: "Noto Sans KR", sans-serif;
+  line-height: 1;
+  transition: all 0.2s ease;
+}
+
+/* 포커스 시 강조 */
+.search-box:focus-within {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12), 0 0 0 2px #357ae8; /* 포인트 강조 */
+  border-color: #357ae8;
+}
+
+/* input-area 중앙 정렬을 더 확실하게 */
+.input-area {
+  display: grid;
+  grid-template-columns: repeat(6, 150px);
+  row-gap: 10px;
+  column-gap: 18px;
+  margin-left: 5em;
+}
+
+.input-area::placeholder {
+  text-align: center;
+}
+
+/* input-area 중앙 정렬을 더 확실하게 */
+.date-area {
+  display: grid;
+  grid-template-columns: repeat(2, 8em);
+  row-gap: 10px;
+  column-gap: 18px;
+  margin-left: 2em;
+
+}
+
+/* 필드 스타일 */
+.field {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+
+
+/* --- 라벨 --- */
+.field label {
+  width: 55px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+  white-space: nowrap;
+}
+
+/* --- input / select 공통 디자인 --- */
+.field input,
+.field select {
+  width: 150px;
+  height: 40px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #333;
+  background: #fff;
+  appearance: none;
+  line-height: 1.2;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05); /* 안쪽 입체감 */
+}
+
+/* 포커스 시 강조 */
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #4c8fff;
+  box-shadow: 0 0 5px rgba(76, 143, 255, 0.5), inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* select 전용 화살표 */
+.field select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+}
+
+/* --- 버튼 --- */
+.search-box-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 30px;
+  margin-top: 0.8em;
+  margin-right: 1em;
+  padding: 20px;
+  background: linear-gradient(135deg, #4c8fff, #357ae8);
+  border: none;
+  border-radius: 5px;
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(64, 150, 255, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #5a9aff, #3e82f0);
+  box-shadow: 0 6px 12px rgba(64, 150, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  background: #357ae8;
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(64, 150, 255, 0.3);
+}
+
+.btn-text {
+  margin: 0;
+  padding: 0;
+}
